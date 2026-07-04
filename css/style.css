@@ -1,0 +1,508 @@
+/* --- 1. RESET & DASAR --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-color: #2c3e50;    /* Biru Gelap */
+    --accent-color: #3498db;     /* Biru Terang */
+    --bg-color: #f4f7f6;         /* Background Abu Muda */
+    --text-white: #ffffff;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    line-height: 1.6;
+    background-color: var(--bg-color);
+    color: #333;
+}
+
+/* --- 2. HEADER --- */
+header {
+    background-color: var(--primary-color);
+    color: var(--text-white);
+    padding: 2.5rem 1rem;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 2.2rem;
+    margin-bottom: 0.5rem;
+}
+
+/* --- 3. NAVIGASI --- */
+nav {
+    background-color: #34495e;
+    display: flex;
+    justify-content: center;
+    position: sticky; /* Menu nempel di atas saat di-scroll */
+    top: 0;
+    z-index: 1000;
+}
+
+nav a {
+    color: var(--text-white);
+    text-decoration: none;
+    padding: 1rem 1.5rem;
+    font-weight: 500;
+    transition: background 0.3s;
+}
+
+nav a:hover {
+    background-color: var(--accent-color);
+}
+
+/* --- 4. KONTEN UTAMA --- */
+main {
+    max-width: 1100px;
+    margin: 2rem auto;
+    padding: 0 20px;
+    min-height: 70vh;
+}
+
+.hero {
+    background: #fff;
+    padding: 3rem;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    margin-bottom: 2.5rem;
+}
+
+.hero h2 {
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+.btn-main {
+    background-color: var(--accent-color);
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.btn-main:hover {
+    transform: scale(1.05);
+    background-color: #2980b9;
+}
+
+/* --- 5. GRID LAYOUT (RESPONSIVE) --- */
+.features {
+    display: grid;
+    /* Membuat kolom otomatis menyesuaikan layar */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #fff;
+    padding: 2rem;
+    border-radius: 8px;
+    border-top: 4px solid var(--accent-color);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.card h3 {
+    margin-bottom: 10px;
+    color: var(--primary-color);
+}
+
+/* --- 6. FOOTER --- */
+footer {
+    background-color: var(--primary-color);
+    color: var(--text-white);
+    text-align: center;
+    padding: 2rem 1rem;
+    margin-top: 3rem;
+}
+
+/* --- 7. MEDIA QUERIES (MOBILE) --- */
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column; /* Menu jadi vertikal di HP */
+    }
+    
+    nav a {
+        text-align: center;
+        border-bottom: 1px solid #455a64;
+    }
+
+    header h1 {
+        font-size: 1.8rem;
+    }
+
+    .hero {
+        padding: 1.5rem;
+    }
+}
+
+table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            background: white;
+        }
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+        th {
+            background-color: var(--accent-color);
+            color: white;
+        }
+        tr:hover {
+            background-color: #f1f1f1;
+        }
+        .status {
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            font-weight: bold;
+        }
+        .tersedia { background: #2ecc71; color: white; }
+        .dipinjam { background: #e74c3c; color: white; }
+
+/* Paste kode ini di bagian bawah file style.css setelah menghapus HTML tadi */
+.form-container {
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    max-width: 600px;
+    margin: 2rem auto;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+    display: flex;
+    flex-direction: column; /* Ini yang bikin label di atas input */
+}
+
+.form-group label {
+    font-weight: bold;
+    margin-bottom: 8px;
+    text-align: left;
+}
+
+.form-group input, 
+.form-group select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box; /* Wajib supaya kotak tidak kelebihan lebar */
+}
+
+.btn-submit {
+    width: 100%;
+    background-color: #2c3e50;
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn-main {
+    display: inline-block;    /* KUNCINYA: Supaya tombol hanya selebar teksnya saja */
+    background-color: #3498db;
+    color: white;
+    padding: 10px 20px;       /* Mengatur jarak dalam tombol (atas-bawah 10px, kiri-kanan 20px) */
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.9rem;        /* Ukuran teks sedikit diperkecil */
+    transition: background 0.3s;
+    margin-top: 15px;         /* Memberi jarak dari teks di atasnya */
+    width: auto;              /* Memastikan lebar tombol otomatis mengikuti panjang teks */
+}
+
+.btn-main:hover {
+    background-color: #2980b9;
+}
+
+nav a.active {
+    background-color: var(--accent-color);
+    color: white;
+    font-weight: bold;
+}
+
+/* ===========================
+   RESPONSIVE DESIGN
+=========================== */
+
+/* Tablet */
+@media (max-width: 768px) {
+
+    nav {
+        flex-wrap: wrap;
+    }
+
+    nav a {
+        flex: 1 1 50%;
+        text-align: center;
+        padding: 12px;
+    }
+
+    .hero {
+        padding: 2rem 1rem;
+    }
+
+    .features {
+        grid-template-columns: 1fr;
+    }
+
+    .form-container {
+        width: 95%;
+        padding: 20px;
+    }
+
+    table {
+        font-size: 14px;
+    }
+
+}
+
+/* Smartphone */
+@media (max-width: 480px) {
+
+    header h1 {
+        font-size: 1.6rem;
+    }
+
+    header p {
+        font-size: 0.9rem;
+    }
+
+    nav {
+        flex-direction: column;
+    }
+
+    nav a {
+        width: 100%;
+        border-bottom: 1px solid rgba(255,255,255,.2);
+    }
+
+    main {
+        padding: 10px;
+    }
+
+    .hero {
+        padding: 20px;
+    }
+
+    .hero h2 {
+        font-size: 1.4rem;
+    }
+
+    .card {
+        padding: 18px;
+    }
+
+    .form-container {
+        padding: 15px;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea,
+    .btn-submit {
+        font-size: 14px;
+    }
+
+    /* Agar tabel bisa discroll ke samping */
+    .table-responsive {
+        overflow-x: auto;
+    }
+
+    table {
+        min-width: 650px;
+    }
+
+}
+
+.form-group textarea {
+    width: 100%;
+    min-height: 100px;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    resize: vertical;
+}
+
+:root{
+    --primary:#334155;
+    --secondary:#475569;
+    --accent:#3b82f6;
+    --success:#16a34a;
+    --danger:#dc2626;
+    --bg:#f8fafc;
+    --card:#ffffff;
+    --text:#1e293b;
+    --border:#e2e8f0;
+}
+
+header{
+    background:linear-gradient(135deg,#334155,#475569);
+    color:#fff;
+    text-align:center;
+    padding:35px 20px;
+}
+
+header h1{
+    font-size:2rem;
+    font-weight:600;
+}
+
+header p{
+    margin-top:8px;
+    color:#dbe4ee;
+}
+
+nav{
+    background:#fff;
+    border-bottom:1px solid var(--border);
+    box-shadow:0 2px 8px rgba(0,0,0,.05);
+}
+
+nav a{
+    color:var(--text);
+    padding:14px 18px;
+    font-size:.95rem;
+}
+
+nav a:hover,
+nav a.active{
+    background:var(--primary);
+    color:#fff;
+}
+
+.hero{
+    background:#fff;
+    padding:35px;
+    border-radius:12px;
+    box-shadow:0 4px 15px rgba(0,0,0,.06);
+}
+
+.hero h2{
+    color:var(--primary);
+}
+
+.hero p{
+    color:#64748b;
+}
+
+.btn-main,
+.btn-submit,
+.btn-edit,
+.btn-hapus{
+
+    font-size:.9rem;
+    padding:9px 16px;
+    border-radius:6px;
+    transition:.25s;
+
+}
+
+.btn-submit{
+    width:auto;
+    min-width:180px;
+    display:inline-block;
+    background:var(--primary);
+}
+
+.form-container{
+    text-align:center;
+}
+
+.form-group{
+    text-align:left;
+}
+
+.btn-edit{
+    background:#f59e0b;
+    color:white;
+    margin-right:5px;
+}
+
+.btn-edit:hover{
+    background:#d97706;
+}
+
+.btn-hapus{
+    background:#dc2626;
+    color:white;
+}
+
+.btn-hapus:hover{
+    background:#b91c1c;
+}
+
+.card{
+    background:#fff;
+    border:1px solid var(--border);
+    box-shadow:0 3px 10px rgba(0,0,0,.05);
+    border-radius:10px;
+    padding:25px;
+}
+
+.card:hover{
+    transform:translateY(-3px);
+}
+
+table{
+    box-shadow:0 3px 10px rgba(0,0,0,.05);
+}
+
+th{
+    background:#475569;
+}
+
+tr:hover{
+    background:#f8fafc;
+}
+
+.toolbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin:20px 0;
+    gap:15px;
+    flex-wrap:wrap;
+}
+
+.toolbar input{
+    flex:1;
+    min-width:250px;
+    padding:10px 15px;
+    border:1px solid #ccc;
+    border-radius:6px;
+}
+
+.card-statistik{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+    margin:25px 0;
+}
+
+.card-statistik .card{
+    text-align:center;
+}
+
+.card-statistik h3{
+    font-size:2rem;
+    color:#334155;
+}
+
+.table-responsive{
+    overflow-x:auto;
+}

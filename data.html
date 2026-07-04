@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Peminjaman - SIPus Digital</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>SIPus Digital</h1>
+        <p>Data Peminjaman Buku Perpustakaan</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Beranda</a>
+        <a href="koleksi.html">Koleksi Buku</a>
+        <a href="peminjaman.html">Peminjaman</a>
+        <a href="kontak.html">Kontak</a>
+        <a href="data.html" class="active">Data Peminjaman</a>
+    </nav>
+
+    <main>
+
+        <section class="hero">
+            <h2>Database Peminjaman</h2>
+            <p>Daftar seluruh data peminjaman buku yang telah tersimpan.</p>
+        </section>
+
+        <div class="toolbar">
+
+            <input
+                type="text"
+                id="search"
+                placeholder="Cari berdasarkan Nama atau NIM..."
+                onkeyup="cariData()">
+
+            <button class="btn-hapus" onclick="hapusSemua()">
+                Hapus Semua
+            </button>
+
+        </div>
+
+        <div class="card-statistik">
+
+            <div class="card">
+                <h3 id="total">0</h3>
+                <p>Total Data</p>
+            </div>
+
+            <div class="card">
+                <h3 id="layanan">0</h3>
+                <p>Peminjaman Buku</p>
+            </div>
+
+        </div>
+
+        <p id="jumlahData"></p>
+
+        <div class="table-responsive">
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>No</th>
+                        <th>Nama</th>
+                        <th>NIM</th>
+                        <th>Jenis Layanan</th>
+                        <th>Keterangan</th>
+                        <th>Aksi</th>
+                    </tr>
+                </thead>
+
+                <tbody id="tbody">
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 SIPus Digital</p>
+    </footer>
+
+    <script src="js/data.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Peminjaman - SIPus Digital</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<header>
+    <h1>SIPus Digital</h1>
+    <p>Formulir Peminjaman Buku Perpustakaan</p>
+</header>
+
+<nav>
+    <a href="index.html">Beranda</a>
+    <a href="koleksi.html">Koleksi Buku</a>
+    <a href="peminjaman.html" class="active">Peminjaman</a>
+    <a href="kontak.html">Kontak</a>
+    <a href="data.html">Data Peminjaman</a>
+</nav>
+
+<body>
+
+    <form id="formPeminjaman">
+
+        <div class="form-group">
+            <label>Nama</label>
+            <input type="text" id="nama" required>
+        </div>
+
+        <div class="form-group">
+            <label>NIM</label>
+            <input type="text" id="nim" required>
+        </div>
+
+        <div class="form-group">
+            <label>Jenis Layanan</label>
+            <select id="layanan">
+                <option>Peminjaman Buku</option>
+                <option>Pengembalian Buku</option>
+                <option>Perpanjangan</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>Keterangan</label>
+            <textarea id="keterangan"></textarea>
+        </div>
+
+        <button type="submit" class="btn-submit">
+            Simpan Data
+        </button>
+
+    </form>
+
+<script src="js/script.js"></script>
+</body>
+</html>
